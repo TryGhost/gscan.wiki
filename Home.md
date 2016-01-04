@@ -1,6 +1,6 @@
 Ideas for features to add to the checker
 
-- [ ] Use the [changelog](http://themes.ghost.org/docs/changelog) to create an idea of compatibility: 
+- [ ] Use the [changelog](http://themes.ghost.org/docs/changelog) to create an idea of compatibility
 - [ ] Support for checking a GitHub repo
 - [ ] Score / rating
 - [ ] Supported feature list
