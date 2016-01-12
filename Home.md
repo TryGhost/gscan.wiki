@@ -4,6 +4,11 @@ Ideas for features to add to the checker
 - [ ] Support for checking a GitHub repo
 - [ ] Score / rating
 - [ ] Supported feature list
+    - [ ] `{{ghost_head}}` and `{{ghost_foot}}`
+    - [ ] `{{navigation}}`
+    - [ ] `{{get}}` or api js (_maybe break this down into more specifics? tags, recent posts, etc_)
+    - [ ] jQuery
+    - [ ] Comments
 
 Things to check for:
 
