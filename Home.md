@@ -6,14 +6,19 @@ Ideas for features to add to the checker
 - [ ] Supported feature list
     - [ ] `{{ghost_head}}` and `{{ghost_foot}}`
     - [ ] `{{navigation}}`
+    - [ ] post images `{{image}}` inside posts on post list, or post page
+    - [ ] next / previous posts
     - [ ] `{{get}}` or api js (_maybe break this down into more specifics? tags, recent posts, etc_)
     - [ ] jQuery
     - [ ] Comments
 
 Things to check for:
 
-- [ ] errors.hbs files which use layouts 
-- [ ] Bad syntax in templates
+- [ ] errors.hbs files which use layouts / helpers
+- [x] Bad syntax in templates
 - [ ] The old content zero hack
 - [ ] CSS files which include assets without a cache busting query string
 - [ ] Themes where hashtags won't work because foreach tags is used
+- [ ] JS which uses the RSS feed to do things which the API should be used for
+- [ ] Deprecated CSS classes
+- [ ] Deprecated helpers
