@@ -22,3 +22,4 @@ Things to check for:
 - [ ] JS which uses the RSS feed to do things which the API should be used for
 - [ ] Deprecated CSS classes
 - [ ] Deprecated helpers
+- [ ] Using the `{{url}}` helper
